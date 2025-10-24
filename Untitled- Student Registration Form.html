@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 50px;
+      background: url("https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-6/488705939_1125764659561124_6235202469370753001_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHrT7PvbyjR30KXlfZ5L1Bh1Jke_vXuLOTUmR7-9e4s5OGVXsa-1ZZ87hOczAlnOxmW6Uoti_r2X7uTM4y1TwId&_nc_ohc=hW2D4GigTv4Q7kNvwExGC0p&_nc_oc=Adlu-RMxq7O3r_cA-BSZ7adkZRMVSEFRK9DOGiL5ls13XjlhA9qFhRXffMdhK3MHD1c&_nc_zt=23&_nc_ht=scontent.fceb2-2.fna&_nc_gid=A5qpb3oIWXgIq3y3V18HvQ&oh=00_AfdSo38oG1wB6s9JULhTvX7HDb4CrTo2wK0P7S8uW4bx-A&oe=6900905F") 
+        no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.2em;
+      background: linear-gradient(90deg, #ff8a00, #e52e71, #9b00ff, #00c6ff);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 5s ease infinite;
+      text-shadow: 0 0 15px rgba(255,255,255,0.4);
+      margin-bottom: 20px;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    form {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      color: #333;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      transition: 0.3s;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    input[type="date"]:focus,
+    input[type="tel"]:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #2575fc;
+      box-shadow: 0 0 8px rgba(37,117,252,0.5);
+      outline: none;
+    }
+
+    .radio-group,
+    .checkbox-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .form-actions {
+      text-align: center;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      padding: 10px 25px;
+      border: none;
+      background: linear-gradient(90deg, #2575fc, #6a11cb);
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      margin: 5px;
+      transition: 0.3s;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<h2>Student Registration Form</h2>
+
+<form action="#" method="post">
+  <div class="form-group">
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+  </div>
+
+  <div class="form-group">
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+  </div>
+
+  <div class="form-group">
+    <label>Gender:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="gender" value="Male" required> Male</label>
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+  </div>
+
+  <div class="form-group">
+    <label for="course">Select Course:</label>
+    <select id="course" name="course" required>
+      <option value="">-- Choose Course --</option>
+      <option value="BEED">BEED</option>
+      <option value="BOHM">HM</option>
+      <option value="BOTM">TM</option>
+      <option value="BlT">BlndTech COMPUTER</option>
+      <option value="BIT">BlndTech ELECTRONICS</option>
+      <option value="BOSS">SOCIAL STUDIES</option>
+      <option value="BSED">BSED MATH</option>
+      <option value="BSED">BSED ENGLISH</option>
+      <option value="BSED">BSED FILIPINO</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Hobbies:</label>
+    <div class="checkbox-group">
+      <label><input type="checkbox" name="hobbies" value="Reading"> Reading</label>
+      <label><input type="checkbox" name="hobbies" value="ESPORT"> Esports</label>
+      <label><input type="checkbox" name="hobbies" value="Music"> Music</label>
+      <label><input type="checkbox" name="hobbies" value="Sports"> Sports</label>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="address">Address:</label>
+    <textarea id="address" name="address" rows="4" required></textarea>
+  </div>
+
+  <div class="form-actions">
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+  </div>
+</form>
+
+</body>
+</html>
